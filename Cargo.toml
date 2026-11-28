@@ -29,7 +29,7 @@ tokio = { version = "1", features = [
     "signal",
     "time",
 ] }
-axum-login = "0.18"
+axum-login = "0.19"
 tower-sessions-rusqlite-store = "~0.14.1"
 password-auth = "1"
 askama = "0.16.1"
